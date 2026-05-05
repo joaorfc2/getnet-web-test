@@ -4,16 +4,10 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
-import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
-import org.openqa.selenium.support.ui.Select;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
-import java.text.DateFormat;
-import java.text.SimpleDateFormat;
-import java.util.ArrayList;
-import java.util.Date;
-import java.util.List;
+
 
 public class DefaultActions {
 
@@ -63,7 +57,6 @@ public class DefaultActions {
         wait.until(ExpectedConditions.and(ExpectedConditions.presenceOfElementLocated(elementLocator),
                 ExpectedConditions.visibilityOfElementLocated(elementLocator),
                 ExpectedConditions.elementToBeClickable(elementLocator)));
-        //driver.findElement(elementLocator).click();
     }
 
     public void waitElementToBeClickable(By locator) {
